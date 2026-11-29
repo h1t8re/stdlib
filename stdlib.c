@@ -226,11 +226,11 @@ void convert_integer_to_binary(int *restrict array, const int number, const int 
         }
 }
 
-double pow(double x, double y)
+double pow(double x, double y, double z)
 {
         if(y == 1)
-                return x;
-        return pow(x*x, y-1);
+                return x*z;
+        return pow(x, y-1, x*z);
 }
 
 int convert_binary_to_integer(int *array, int architecture)
