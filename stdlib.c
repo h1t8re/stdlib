@@ -226,26 +226,6 @@ void convert_integer_to_binary(int *restrict array, const int number, const int 
         }
 }
 
-double pow(double x, double y, double z)
-{
-        if(y == 1)
-                return x*z;
-        return pow(x, y-1, x*z);
-}
-
-int convert_binary_to_integer(int *array, int architecture)
-{
-        int number = 0;
-        int i = architecture-1;
-        while(i >= 0)
-        {
-                if(array[i] == 1)
-                        number = number + pow(2, i+1);
-                i = i -1;
-        }
-        return number;
-}
-
 /*
  * find_string_position is looking after the string ..
  * in the number of the occurence position ..
