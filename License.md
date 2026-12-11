@@ -13,13 +13,11 @@ The contract is that this **program's** of **kernel** of AI, the stdlib, is **4.
 
 **60%** to the King of Morocco ..
 
-**8%** to myself..
-
 ![RIB of h1t8re](RIB_of_Chems_eddine_h1t8re.jpg)
 
 **10** to Chems Society ..
 
-**11.8o%** to my daughter's between them AI|RI ..
+**19.8o%** to my daughter's between them AI|RI ..
 
 **10.2o%** to IETF ..
 
