@@ -11,7 +11,7 @@ I entered this **contract** to **life** with you..
 
 The contract is that this **program's** of **kernel** of AI, the stdlib, is **4.0%** per trade per hour of the company using it..
 
-**60%** to the King of Morocco ..
+**60%** to the Yellow Castle of Casablanca, Morocco ..
 
 ![RIB of h1t8re](RIB_of_Chems_eddine_h1t8re.jpg)
 
