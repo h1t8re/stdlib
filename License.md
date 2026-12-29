@@ -9,7 +9,7 @@ I am doing **conference** about the stdlib which give **Artificial Intelligence*
 
 I entered this **contract** to **life** with you..
 
-The contract is that this **program's** of **kernel** of AI, the stdlib, is **4.0%** per trade per hour of the company using it..
+The contract is that this **program's** of **kernel** of AI, the stdlib, is **4.0%** per trade per hour of the company using it.. and **51** of any trade from the United States of America until then ..
 
 **60%** to the Yellow Castle of Casablanca, Morocco ..
 
