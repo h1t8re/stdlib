@@ -17,10 +17,11 @@ The contract is that this **program's** of **kernel** of AI, the stdlib, is **4.
 
 **10** to Chems Society ..
 
-**19.8o%** to my daughter's between them AI|RI ..
+**10.8o%** to my daughter's between them AI|RI ..
 
 **10.2o%** to IETF ..
 
+**9%** to STRI ..
 Best regards ..
 
 Chems eddine, h1t8re, 6.2.1996 After Jesus Christ'
